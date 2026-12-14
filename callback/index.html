@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Tesla Pilot - sign-in code</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:3rem auto;max-width:40rem;padding:0 1rem;color:#222;text-align:center}
+#code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:2rem;word-break:break-all;user-select:all;-webkit-user-select:all;padding:1rem;border:2px dashed #888;border-radius:8px;margin:1.5rem 0}
+button{font-size:1.1rem;padding:.6rem 1.4rem;cursor:pointer}
+.note{font-size:1.2rem;font-weight:600}
+.meta{color:#555;font-size:.95rem;word-break:break-all}
+.err{color:#b00020;font-weight:600}
+</style>
+</head>
+<body>
+<h1>Tesla Pilot</h1>
+<div id="msg"></div>
+<div id="code" tabindex="0"></div>
+<button id="copy" type="button">Copy code</button>
+<p class="note">Paste this code back to Tesla Pilot</p>
+<p class="meta" id="state"></p>
+<script>
+(function () {
+  var p = new URLSearchParams(window.location.search);
+  var code = p.get("code");
+  var state = p.get("state");
+  var error = p.get("error");
+  var desc = p.get("error_description");
+  var codeEl = document.getElementById("code");
+  var msgEl = document.getElementById("msg");
+  var btn = document.getElementById("copy");
+  if (error) {
+    msgEl.className = "err";
+    msgEl.textContent = "Sign-in error: " + error + (desc ? " - " + desc : "");
+    codeEl.style.display = "none";
+    btn.style.display = "none";
+  } else if (code) {
+    codeEl.textContent = code;
+  } else {
+    msgEl.textContent = "No code was found in this link.";
+    codeEl.style.display = "none";
+    btn.style.display = "none";
+  }
+  if (state) document.getElementById("state").textContent = "state: " + state;
+  btn.addEventListener("click", function () {
+    var done = function () { btn.textContent = "Copied"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      var r = document.createRange();
+      r.selectNodeContents(codeEl);
+      var s = window.getSelection();
+      s.removeAllRanges(); s.addRange(r);
+      try { document.execCommand("copy"); done(); } catch (e) {}
+    }
+  });
+})();
+</script>
+</body>
+</html>
