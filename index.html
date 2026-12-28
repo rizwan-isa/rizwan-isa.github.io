@@ -1,14 +1,404 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Tesla Pilot</title>
-<style>body{font-family:system-ui,sans-serif;margin:3rem auto;max-width:36rem;padding:0 1rem;color:#222}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b10">
+  <meta name="description" content="Rizwan Isa | Engineering Services. KiCad 10 PCB design and embedded firmware development: ESP-IDF, STM32 and RP2040 C/C++, board bring-up, Python test tooling and JLCPCB turnkey DFM packages.">
+  <meta property="og:title" content="Rizwan Isa | Engineering Services">
+  <meta property="og:description" content="KiCad PCB design and embedded firmware development, from schematic to a JLCPCB-ready board running ESP-IDF, STM32 or RP2040 firmware.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/projects/17-cm5-edge-ai/01-hero.jpg">
+  <title>Rizwan Isa | Engineering Services — KiCad PCB Design &amp; Embedded Firmware</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/space-grotesk.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/projects/17-cm5-edge-ai/01-hero.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-<h1>Tesla Pilot</h1>
-<p>Public key hosting for a Tesla Fleet API app.</p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Rizwan Isa | Engineering Services, back to top">
+        <img src="assets/es_mark_light.png" alt="" width="772" height="455" class="brand-mark">
+        <span class="brand-text">
+          <strong>Rizwan Isa</strong>
+          <span>Engineering Services</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#firmware">Firmware</a>
+        <a href="#services">Services</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-gold btn-sm header-cta" href="https://www.upwork.com/freelancers/~01bc296abbca64c145" target="_blank" rel="noopener noreferrer">Hire on Upwork</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> PCB design · Embedded firmware · Bring-up &amp; test</p>
+          <h1 id="hero-title">KiCad PCB design and <em>embedded firmware</em>, from schematic to working product.</h1>
+          <p class="lead">Multilayer KiCad 10 boards with JLCPCB-ready Gerbers, BOM and CPL, plus the embedded C/C++ firmware that runs on them: ESP-IDF and FreeRTOS, STM32 HAL/LL, RP2040 SDK, MQTT/OTA, board bring-up and Python test tooling.</p>
+          <ul class="hero-points">
+            <li><span>01</span>KiCad 10 PCB Design</li>
+            <li><span>02</span>Embedded Firmware Development</li>
+            <li><span>03</span>Board Bring-Up &amp; Python Test</li>
+            <li><span>04</span>JLCPCB Turnkey DFM</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#projects">View flagship projects</a>
+            <a class="btn btn-ghost" href="#firmware">Firmware development</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>10+</dt><dd>years designing and testing electronics</dd></div>
+            <div><dt>ESP32 · STM32 · RP2040</dt><dd>embedded C/C++ firmware platforms</dd></div>
+            <div><dt>KiCad 10</dt><dd>plus Altium to KiCad migration</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-visual">
+          <div class="hero-frame">
+            <picture>
+              <source type="image/webp" srcset="assets/projects/17-cm5-edge-ai/01-hero-800.webp 800w, assets/projects/17-cm5-edge-ai/01-hero.webp 1600w" sizes="(max-width: 900px) 92vw, 560px">
+              <img src="assets/projects/17-cm5-edge-ai/01-hero.jpg" width="1600" height="1200" alt="Populated 3D view of a 6-layer CM5 edge-AI carrier board" fetchpriority="high">
+            </picture>
+          </div>
+          <figcaption>
+            <img src="assets/es_logo.png" alt="Engineering Services logo" width="776" height="645">
+            <span>6-layer CM5 edge-AI carrier · populated 3D view</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FOCUS AREAS -->
+    <section class="focus" aria-labelledby="focus-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What I build</p>
+          <h2 id="focus-title">Boards for connected products, AI devices and motor control</h2>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">AI</div>
+            <h3>Edge-AI hardware</h3>
+            <p>Compute Module carriers for vision and edge inference: multilayer stackups, USB-C, Ethernet, PoE and NVMe.</p>
+          </article>
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">HA</div>
+            <h3>Voice AI &amp; home assistant devices</h3>
+            <p>ESP32-S3 voice satellites, microphone and speaker audio paths, smart-home gateways, and ESPHome-ready nodes.</p>
+          </article>
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">IoT</div>
+            <h3>Matter / Thread &amp; IoT nodes</h3>
+            <p>Low-power ESP32-C6 and ESP32-C3 boards with Wi-Fi, BLE and 802.15.4, battery charging and RF keepout checks.</p>
+          </article>
+          <article class="focus-card">
+            <div class="focus-icon" aria-hidden="true">FOC</div>
+            <h3>Motor control &amp; power</h3>
+            <p>BLDC and brushless drivers with FOC support, current sensing, high-current copper and thermal review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIRMWARE -->
+    <section class="firmware" id="firmware" aria-labelledby="firmware-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Embedded firmware development</p>
+          <h2 id="firmware-title">Firmware, bring-up and test for the boards I design</h2>
+          <p class="section-sub">PCB design and firmware from one engineer: drivers, real-time control, connectivity, secure updates and the test tools that prove a board works.</p>
+        </div>
+        <div class="fw-grid">
+          <article class="fw-card">
+            <div class="focus-icon" aria-hidden="true">ESP</div>
+            <h3>ESP-IDF &amp; FreeRTOS</h3>
+            <p class="fw-chips">ESP32-S3 · ESP32-C3 · ESP32-C6</p>
+            <ul>
+              <li>Wi-Fi and BLE connectivity</li>
+              <li>Matter / Thread device firmware</li>
+              <li>Audio and voice pipelines</li>
+              <li>AWS IoT MQTT and secure OTA updates</li>
+            </ul>
+          </article>
+          <article class="fw-card">
+            <div class="focus-icon" aria-hidden="true">STM</div>
+            <h3>STM32Cube HAL/LL &amp; FreeRTOS</h3>
+            <p class="fw-chips">STM32F4 · STM32H7</p>
+            <ul>
+              <li>Real-time control and FOC BLDC motor control</li>
+              <li>CAN-FD, RS-485 / Modbus and LoRaWAN</li>
+              <li>IMU and flight-control loops</li>
+              <li>DMA and low-power sleep modes</li>
+            </ul>
+          </article>
+          <article class="fw-card">
+            <div class="focus-icon" aria-hidden="true">RP</div>
+            <h3>RP2040 C/C++ SDK &amp; PIO</h3>
+            <p class="fw-chips">Deterministic timing</p>
+            <ul>
+              <li>PIO state machines for precise motor and sensor timing</li>
+              <li>Peripheral drivers in C/C++</li>
+              <li>Motor driver control loops</li>
+            </ul>
+          </article>
+          <article class="fw-card">
+            <div class="focus-icon" aria-hidden="true">TST</div>
+            <h3>Hardware bring-up &amp; automated test</h3>
+            <p class="fw-chips">First power-on to production</p>
+            <ul>
+              <li>First-power-on debug over JTAG / SWD</li>
+              <li>Oscilloscope and logic-analyser validation</li>
+              <li>Python automated factory end-of-line (EOL) test</li>
+              <li>Python desktop bring-up tools</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">Flagship projects</p>
+            <h2 id="projects-title">Populated 3D board views</h2>
+            <p class="section-sub">Fourteen populated boards. Select one to open its gallery: 3D views, copper routing, schematic and JLCPCB production package.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="esp32" aria-pressed="false">ESP32</button>
+            <button type="button" class="chip" data-filter="edge-ai" aria-pressed="false">Edge AI</button>
+            <button type="button" class="chip" data-filter="home" aria-pressed="false">AI &amp; Home Assistant</button>
+            <button type="button" class="chip" data-filter="motor" aria-pressed="false">Motor control</button>
+            <button type="button" class="chip" data-filter="stm32" aria-pressed="false">STM32</button>
+            <button type="button" class="chip" data-filter="dfm" aria-pressed="false">DFM</button>
+          </div>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <p class="empty-note" id="empty-note" hidden>No published projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Fixed-price services</p>
+          <h2 id="services-title">Project Catalog packages</h2>
+          <p class="section-sub">Clear scope, fixed deliverables.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <p class="service-no">Package 01</p>
+            <h3>Pre-Manufacture KiCad / JLCPCB DFM Review</h3>
+            <p class="price"><span>From</span> $80</p>
+            <p>Review of one board before you order.</p>
+            <ul>
+              <li>ERC/DRC notes</li>
+              <li>Stackup check</li>
+              <li>Connector and ESD check</li>
+              <li>Written list of fixes</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#contact">Ask about this review</a>
+          </article>
+          <article class="service-card">
+            <p class="service-no">Package 02</p>
+            <h3>Altium to KiCad 10 Migration</h3>
+            <p class="price"><span>From</span> $150</p>
+            <p>Convert one Altium project to KiCad.</p>
+            <ul>
+              <li>Library restore where needed</li>
+              <li>ERC/DRC after migration</li>
+              <li>KiCad project returned</li>
+              <li>PDF of the design</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#contact">Ask about migration</a>
+          </article>
+          <article class="service-card service-card-featured">
+            <p class="service-no">Package 03</p>
+            <h3>ESP32-S3/C3 Schematic + 4-Layer JLCPCB Layout</h3>
+            <p class="price"><span>From</span> $350</p>
+            <p>Schematic and 4-layer layout for one ESP32 board.</p>
+            <ul>
+              <li>Schematic capture</li>
+              <li>4-layer PCB layout</li>
+              <li>Gerbers, BOM and CPL</li>
+              <li>Firmware bring-up quoted separately</li>
+            </ul>
+            <a class="btn btn-gold btn-block" href="#contact">Ask about a board</a>
+          </article>
+          <article class="service-card">
+            <p class="service-no">Package 04</p>
+            <h3>Embedded Firmware &amp; Board Bring-Up</h3>
+            <p class="price"><span>From</span> $250</p>
+            <p>ESP32, STM32 or RP2040 C/C++ firmware and bring-up for one board.</p>
+            <ul>
+              <li>ESP-IDF, STM32 HAL/LL or RP2040 SDK firmware</li>
+              <li>Peripheral drivers and FreeRTOS tasks</li>
+              <li>MQTT / AWS IoT connectivity and OTA updates</li>
+              <li>First-power-on bring-up and debug notes</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#contact">Ask about firmware</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How a project runs</p>
+          <h2 id="process-title">From inputs to a manufactured board running firmware</h2>
+        </div>
+        <ol class="process-list">
+          <li><span>1</span><h3>Inputs</h3><p>Send the schematic, the board files, or a short description of the product.</p></li>
+          <li><span>2</span><h3>Design</h3><p>Schematic capture and 2 to 8 layer layout in KiCad 10, or Altium to KiCad migration.</p></li>
+          <li><span>3</span><h3>Review</h3><p>ERC/DRC, stackup, USB-C, ESD, RF keepout and clearance checks before manufacture.</p></li>
+          <li><span>4</span><h3>Outputs &amp; firmware</h3><p>Gerbers, drill, LCSC/JLCPCB BOM and CPL, 3D board views, then firmware bring-up and test on the assembled board.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="stack" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Technical stack</p>
+          <h2 id="stack-title">Tools and platforms</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>PCB design</h3>
+            <ul class="tags">
+              <li>KiCad 10</li><li>Altium Migration</li><li>Schematic Capture</li><li>Multilayer PCB</li><li>USB-C</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Firmware</h3>
+            <ul class="tags">
+              <li>ESP-IDF</li><li>FreeRTOS</li><li>STM32CubeIDE / HAL / LL</li><li>RP2040 C/C++ SDK</li><li>ESPHome / Matter</li><li>Embedded C/C++</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Connectivity &amp; updates</h3>
+            <ul class="tags">
+              <li>MQTT / AWS IoT / OTA</li><li>CAN-FD / RS-485 / Modbus</li><li>LoRaWAN</li><li>BLE / Wi-Fi</li><li>Matter / Thread</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Connected &amp; AI hardware</h3>
+            <ul class="tags">
+              <li>Matter / Thread</li><li>Edge AI (CM5)</li><li>Voice AI</li><li>Home Assistant hardware</li><li>BLE / Wi-Fi</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Power &amp; motion</h3>
+            <ul class="tags">
+              <li>FOC BLDC</li><li>Motor drivers</li><li>USB-C PD</li><li>PoE</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Manufacturing</h3>
+            <ul class="tags">
+              <li>JLCPCB DFM</li><li>JLCPCB CI</li><li>LCSC BOM</li><li>CPL</li><li>Gerbers</li><li>ERC/DRC signoff</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Bring-up &amp; test</h3>
+            <ul class="tags">
+              <li>JTAG / SWD bring-up</li><li>Oscilloscope / logic analyser</li><li>Python PyQt / EOL Test</li><li>Test Development</li><li>Production test</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Have a board to design, or firmware to write and bring up?</h2>
+          <p class="lead">Send the schematic, the board files, or a short description of the product and its firmware. I will tell you what is ready to order, what firmware it needs, and what to fix first.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://www.upwork.com/freelancers/~01bc296abbca64c145" target="_blank" rel="noopener noreferrer">Message me on Upwork</a>
+            <a class="btn btn-ghost" href="#projects">See the projects</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <img src="assets/es_logo.png" alt="Engineering Services logo" width="776" height="645">
+          <p class="contact-name">Rizwan Isa <span>|</span> Engineering Services</p>
+          <ul>
+            <li>KiCad 10 PCB design and Altium migration</li>
+            <li>ESP32, STM32 and RP2040 firmware development</li>
+            <li>Board bring-up and Python EOL test tooling</li>
+            <li>JLCPCB turnkey DFM, BOM and CPL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Rizwan Isa | Engineering Services</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <!-- GALLERY LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <div class="lb-shell">
+      <header class="lb-head">
+        <div>
+          <p class="lb-kicker" id="lb-kicker"></p>
+          <h2 id="lb-title"></h2>
+        </div>
+        <button type="button" class="lb-close" id="lb-close" aria-label="Close gallery">&times;</button>
+      </header>
+      <div class="lb-body">
+        <div class="lb-stage">
+          <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">&#8249;</button>
+          <figure class="lb-figure">
+            <img id="lb-image" alt="">
+            <div class="lb-pending" id="lb-pending" hidden>
+              <span id="lb-pending-label"></span>
+              <small>Gallery image in preparation</small>
+            </div>
+          </figure>
+          <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next image">&#8250;</button>
+        </div>
+        <aside class="lb-side">
+          <p class="lb-caption" id="lb-caption"></p>
+          <p class="lb-summary" id="lb-summary"></p>
+          <dl class="lb-specs" id="lb-specs"></dl>
+          <ul class="tags" id="lb-tags"></ul>
+          <div class="lb-thumbs" id="lb-thumbs" role="tablist" aria-label="Gallery images"></div>
+          <p class="lb-count" id="lb-count"></p>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="wrap">Enable JavaScript to browse the project galleries.</p></noscript>
 </body>
 </html>
