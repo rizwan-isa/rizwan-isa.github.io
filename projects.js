@@ -1,29 +1,4 @@
-/*
- * Rizwan Isa | Engineering Services — portfolio data
- * ---------------------------------------------------
- * The page renders every project from this file. To add or update a project,
- * edit PROJECTS only; index.html does not need to change.
- *
- * Fields
- *   id        Blueprint number from plan.md (1–20) or the Batch 3 board number (21–26).
- *   slug      Folder name under assets/projects/<slug>/.
- *   status    "ready"   → shown in the showcase (needs a populated 3D cover).
- *             "planned" → hidden on the public page; listed only in preview mode
- *                         (open index.html?preview=1) as an "in preparation" card.
- *   featured  true → larger card at the top of the showcase.
- *   category  One or more of: esp32 | edge-ai | home | motor | stm32 | dfm
- *   gallery   Multi-image gallery. Each entry:
- *               { slot, src, alt, caption }
- *             slot is one of GALLERY_SLOTS below. Leave src empty ("") for a
- *             view that is not rendered yet: it is skipped on the public page
- *             and shown as a dashed placeholder in preview mode.
- *             Drop finished files into assets/projects/<slug>/ using the slot
- *             file names and fill in src, e.g.
- *               assets/projects/17-cm5-edge-ai/04-copper.webp
- *
- * Rules: zero client IP. Never name or show past employers or clients.
- * No third-party citations or upstream project names in titles or copy.
- */
+/* Rizwan Isa | Engineering Services — portfolio data */
 
 window.GALLERY_SLOTS = [
   { slot: "hero",       file: "01-hero.webp",       label: "Hero cover · populated 3D" },
@@ -118,12 +93,12 @@ window.PROJECTS = [
     title: "CM4 Smart-Home Gateway",
     kicker: "CM4 · Home automation",
     category: ["home", "edge-ai"],
-    summary: "Multilayer Raspberry Pi CM4 gateway carrier for home automation, with Zigbee, Thread, LoRa and wM-Bus radio modules, NVMe storage, PoE Ethernet, RS485 and USB.",
+    summary: "Multilayer Raspberry Pi CM4 gateway carrier for home automation, with Zigbee, Thread, LoRa and wM-Bus radio modules, NVMe storage, PoE Ethernet, RS-485 and USB.",
     specs: [
       ["Module", "Raspberry Pi CM4"],
       ["Radios", "Zigbee, Thread, LoRa, wM-Bus, ESP32-C3"],
       ["Stack", "4 copper layers"],
-      ["I/O", "PoE Ethernet, NVMe, USB hub, RS485, terminal blocks"],
+      ["I/O", "PoE Ethernet, NVMe, USB hub, RS-485, terminal blocks"],
     ],
     tags: ["CM4", "Home automation", "Zigbee", "Thread", "LoRa", "PoE", "NVMe"],
     gallery: [
@@ -389,21 +364,5 @@ window.PROJECTS = [
       { slot: "schematic", src: "", alt: "", caption: "" },
       { slot: "dfm", src: "assets/projects/26-stm32-flight-controller/06-dfm.webp", alt: "", caption: "" },
     ]
-  },
-
-  /* ---- Planned slots (blueprint #1–#20). Hidden unless ?preview=1. ----
-     When a populated 3D cover is ready, set status: "ready" and add the hero
-     gallery entry. Titles are working titles from the blueprint. */
-  { id: 3,  slug: "03-esp32-keyword-spotting", status: "planned", title: "ESP32 Keyword-Spotting Board", kicker: "Voice · Audio", category: ["home", "esp32"], summary: "ESP32 board with I2S MEMS microphone, audio input review and bring-up notes.", tags: ["ESP32", "I2S microphone", "Keyword spotting"], gallery: [] },
-  { id: 18, slug: "18-matter-thread-node", status: "planned", title: "Matter / Thread Low-Power Node", kicker: "Matter · Thread", category: ["home", "esp32"], summary: "ESP32-C6 Wi-Fi 6, BLE and 802.15.4 node with battery and solar charging.", tags: ["ESP32-C6", "Matter", "Thread", "Low power"], gallery: [] },
-  { id: 8,  slug: "08-esp32-relay-board", status: "planned", title: "4-Channel ESP32 Relay Board", kicker: "IoT control", category: ["home", "esp32"], summary: "Relay drive and isolation review with production outputs.", tags: ["ESP32", "Relays", "Isolation"], gallery: [] },
-  { id: 2,  slug: "02-kicad10-template", status: "planned", title: "KiCad 10 Production Template and JLCPCB DFM Workflow", kicker: "KiCad workflow · DFM", category: ["dfm"], summary: "Original Engineering Services template, DFM checklist, ERC/DRC and fab outputs.", tags: ["KiCad 10", "DFM", "CI"], gallery: [] },
-  { id: 20, slug: "20-dfm-before-after", status: "planned", title: "Before vs After Pre-Manufacture DFM Review", kicker: "Design review", category: ["dfm"], summary: "Annotated review with issue list, recommendations and automated ERC/DRC outputs.", tags: ["DFM", "EMC review", "ERC/DRC"], gallery: [] },
-  { id: 1,  slug: "01-esp32c3-production", status: "planned", title: "ESP32-C3 Production Package", kicker: "ESP32-C3", category: ["esp32"], summary: "KiCad production package, DFM check and JLCPCB BOM/CPL.", tags: ["ESP32-C3", "JLCPCB"], gallery: [] },
-  { id: 6,  slug: "06-esp32c3-lipo", status: "planned", title: "ESP32-C3 IoT Board with LiPo Charging", kicker: "Battery IoT", category: ["esp32"], summary: "Charger and power-path review with JLCPCB outputs.", tags: ["ESP32-C3", "LiPo", "Power path"], gallery: [] },
-  { id: 7,  slug: "07-esp32c3-nfc", status: "planned", title: "ESP32-C3 NFC Controller Review", kicker: "ESP32-C3 · NFC", category: ["esp32"], summary: "NFC, ESD and DFM review with firmware scaffold.", tags: ["ESP32-C3", "NFC"], gallery: [] },
-  { id: 12, slug: "12-stm32f4-usb-buck", status: "planned", title: "STM32F4 USB + Buck Reference Board", kicker: "STM32", category: ["stm32"], summary: "USB and buck layout review with STM32 bring-up example.", tags: ["STM32F4", "USB", "Buck"], gallery: [] },
-  { id: 13, slug: "13-stm32h7-audio", status: "planned", title: "STM32H7 Audio Board", kicker: "STM32 · Audio", category: ["stm32"], summary: "Analogue audio layout review.", tags: ["STM32H7", "Analogue audio"], gallery: [] },
-  { id: 9,  slug: "09-usbc-pd-100w", status: "planned", title: "100 W USB-C PD Board", kicker: "USB-C PD", category: ["stm32"], summary: "USB-C PD board with STM32 companion. Publish only if the images are confirmed clear of client identity.", tags: ["USB-C PD", "STM32"], gallery: [] },
-  { id: 10, slug: "10-ethernet-stepper", status: "planned", title: "Ethernet Stepper Motor Controller", kicker: "Motor control", category: ["motor"], summary: "Motor driver thermal and current review with production outputs.", tags: ["Stepper", "Ethernet"], gallery: [] }
+  }
 ];

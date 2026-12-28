@@ -198,7 +198,10 @@ section { padding: 84px 0; }
 
 /* Services */
 .services { background: var(--bg-2); border-block: 1px solid var(--line); }
-.service-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.service-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+.service-card { grid-column: span 2; }
+.service-card:nth-child(4) { grid-column: 2 / span 2; }
+.service-card:nth-child(5) { grid-column: 4 / span 2; }
 .service-card { display: flex; flex-direction: column; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
 .service-card-featured { border-color: #5a4720; background: linear-gradient(180deg, #151a1c, var(--panel)); }
 .service-no { font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green); }
@@ -283,7 +286,9 @@ section { padding: 84px 0; }
   .hero { padding: 56px 0; }
   .hero-inner, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
   .hero-frame { transform: none; }
-  .service-grid { grid-template-columns: 1fr; }
+  .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-card, .service-card:nth-child(4), .service-card:nth-child(5) { grid-column: auto; }
+  .service-card:nth-child(5) { grid-column: 1 / -1; max-width: calc(50% - 10px); justify-self: center; width: 100%; }
   .nav-toggle { display: block; }
   .header-cta { display: none; }
   .nav { position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg-2); border-bottom: 1px solid var(--line); display: none; }
@@ -297,7 +302,8 @@ section { padding: 84px 0; }
 @media (max-width: 640px) {
   .wrap { width: calc(100% - 28px); }
   section { padding: 60px 0; }
-  .project-grid, .focus-grid, .process-list, .stack-grid, .fw-grid { grid-template-columns: 1fr; }
+  .project-grid, .focus-grid, .process-list, .stack-grid, .fw-grid, .service-grid { grid-template-columns: 1fr; }
+  .service-card, .service-card:nth-child(4), .service-card:nth-child(5) { grid-column: auto; max-width: none; }
   .hero-points { grid-template-columns: 1fr; }
   .hero-stats { grid-template-columns: 1fr 1fr; gap: 18px; }
   .brand-mark { width: 48px; }
