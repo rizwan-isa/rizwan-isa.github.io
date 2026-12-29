@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b10">
+  <meta name="description" content="Free KiCad DFM review from Rizwan Isa | Engineering Services. Send a KiCad project or Gerbers and get a short written JLCPCB manufacturability report within 2 business days.">
+  <meta property="og:title" content="Free KiCad DFM Review | Rizwan Isa | Engineering Services">
+  <meta property="og:description" content="Send a KiCad project or Gerbers and get a free ~15-minute DFM / JLCPCB manufacturability check with a short written report.">
+  <meta property="og:type" content="website">
+  <title>Free KiCad DFM Review — Rizwan Isa | Engineering Services</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/space-grotesk.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <style>
+    /* Free DFM review page — additions on top of styles.css */
+    .dfm-hero { position: relative; overflow: hidden; padding: 84px 0 64px; border-bottom: 1px solid var(--line); }
+    .dfm-hero-inner { position: relative; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center; }
+    .dfm-hero h1 em { font-style: normal; color: var(--gold); }
+    .dfm-badge { display: inline-block; font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #0d1a12; background: var(--green); padding: 5px 11px; border-radius: 999px; margin-bottom: 18px; font-weight: 600; }
+    .dfm-card { background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line-strong); border-radius: 20px; padding: 30px; box-shadow: var(--shadow); }
+    .dfm-card h2 { font-size: 22px; margin-bottom: 14px; }
+    .dfm-card ol { padding-left: 20px; color: var(--muted); display: grid; gap: 10px; }
+    .dfm-card ol strong { color: var(--text); }
+    .dfm-section { border-bottom: 1px solid var(--line); }
+    .dfm-two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .dfm-panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+    .dfm-panel h3 { font-size: 19px; margin-bottom: 12px; }
+    .dfm-panel ul { list-style: none; display: grid; gap: 9px; color: var(--muted); }
+    .dfm-panel li { padding-left: 22px; position: relative; }
+    .dfm-panel li::before { content: ""; position: absolute; left: 0; top: 10px; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .dfm-panel.limits li::before { background: var(--gold); }
+    .dfm-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+    table.dfm-table { width: 100%; border-collapse: collapse; background: var(--panel); font-size: 15px; }
+    .dfm-table th, .dfm-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .dfm-table th { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); background: var(--panel-2); }
+    .dfm-table td.p { font-family: var(--display); color: var(--gold); font-weight: 600; white-space: nowrap; }
+    .dfm-table tr:last-child td { border-bottom: 0; }
+    .dfm-mail { font-family: var(--mono); color: var(--gold-soft); word-break: break-all; }
+    .dfm-note { color: var(--dim); font-size: 14px; margin-top: 14px; }
+    @media (max-width: 900px) { .dfm-hero-inner, .dfm-two { grid-template-columns: 1fr; } .dfm-hero { padding: 56px 0; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Rizwan Isa | Engineering Services, home">
+        <img src="assets/es_mark_light.png" alt="" width="772" height="455" class="brand-mark">
+        <span class="brand-text">
+          <strong>Rizwan Isa</strong>
+          <span>Engineering Services</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#firmware">Firmware</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#stack">Stack</a>
+        <a href="#request">Free DFM review</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="btn btn-gold btn-sm header-cta" href="https://www.upwork.com/freelancers/~01bc296abbca64c145" target="_blank" rel="noopener noreferrer">Hire on Upwork</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="dfm-hero" aria-labelledby="dfm-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap dfm-hero-inner">
+        <div>
+          <p class="dfm-badge">Free · No obligation</p>
+          <h1 id="dfm-title">Free KiCad DFM review <em>before you order from JLCPCB</em>.</h1>
+          <p class="lead">Send your KiCad project, or Gerbers, and get a free ~15-minute DFM and manufacturability check with a short written report on the top issues to fix. Worldwide, remote, within 2 business days.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="mailto:riz786zidane@gmail.com?subject=Free%20KiCad%20DFM%20Review&amp;body=Hi%2C%0A%0AI%27d%20like%20a%20free%20KiCad%20DFM%20review.%0A%0ABoard%3A%20%0AKiCad%20version%3A%20%0ATarget%20assembly%20service%20and%20quantity%3A%20%0AAnything%20I%27m%20worried%20about%3A%20%0A%0AFiles%3A%20attached%20or%20linked%20here%0A">Email your board files</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+          <p class="dfm-note">Or email <span class="dfm-mail">riz786zidane@gmail.com</span> with the subject “Free KiCad DFM Review”.</p>
+        </div>
+        <div class="dfm-card">
+          <h2>What you get</h2>
+          <ol>
+            <li><strong>A verdict:</strong> ready to order, fix before ordering, or needs design work.</li>
+            <li><strong>Up to 5 top findings</strong> with severity, location on the board, and the recommended fix.</li>
+            <li><strong>A quick-checks summary:</strong> ERC/DRC, clearances, drill and annular ring, copper-to-edge, silkscreen, BOM and CPL.</li>
+            <li><strong>A suggested next step</strong>, which can simply be “fix these yourself and order”.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="dfm-section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">From your files to a written DFM report</h2>
+        </div>
+        <ol class="process-list">
+          <li><span>1</span><h3>Send the files</h3><p>Zip the KiCad project (KiCad 6 to 10), or send Gerbers and drill files, ideally with the BOM, CPL and a schematic PDF.</p></li>
+          <li><span>2</span><h3>Review</h3><p>A ~15-minute DFM and JLCPCB manufacturability check of fabrication, assembly, BOM and placement data.</p></li>
+          <li><span>3</span><h3>Report</h3><p>A short written report by email within 2 business days of receiving complete files.</p></li>
+          <li><span>4</span><h3>Your choice</h3><p>Fix the issues yourself, or ask for a fixed-price package if you want the full review or the fixes applied.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CHECKS + LIMITS -->
+    <section class="dfm-section" aria-labelledby="checks-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Scope</p>
+          <h2 id="checks-title">What is checked, and the limits</h2>
+        </div>
+        <div class="dfm-two">
+          <div class="dfm-panel">
+            <h3>Checked in the free review</h3>
+            <ul>
+              <li>ERC and DRC results</li>
+              <li>Track width, clearance, drill size and annular ring against standard fab capability</li>
+              <li>Copper-to-edge clearance, solder mask slivers, via-in-pad</li>
+              <li>Silkscreen over pads, polarity and pin-1 marks</li>
+              <li>Fiducials, component spacing and orientation for assembly</li>
+              <li>USB-C, ESD, power and RF antenna keepout, obvious omissions only</li>
+              <li>BOM LCSC part numbers and CPL rotations against placement</li>
+            </ul>
+          </div>
+          <div class="dfm-panel limits">
+            <h3>Limits</h3>
+            <ul>
+              <li>One board per person or company, one revision</li>
+              <li>Review only: no edits or fixes to your files</li>
+              <li>A focused ~15-minute pass, not the full paid report</li>
+              <li>Manufacturability focus, not a functional, safety, EMC or compliance assessment</li>
+              <li>Your files are used only for the review and are never published</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAID -->
+    <section class="services dfm-section" aria-labelledby="paid-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">If you need more</p>
+          <h2 id="paid-title">Fixed-price follow-on packages</h2>
+          <p class="section-sub">Optional. The free report is useful on its own.</p>
+        </div>
+        <div class="dfm-table-wrap">
+          <table class="dfm-table">
+            <thead><tr><th>Package</th><th>Includes</th><th>Price</th></tr></thead>
+            <tbody>
+              <tr><td>DFM Quick Check</td><td>Complete list of findings with recommended fixes, 2 days</td><td class="p">$80</td></tr>
+              <tr><td>Full DFM Review + Report</td><td>Full schematic, layout, BOM and CPL review, 3 days</td><td class="p">$160</td></tr>
+              <tr><td>Review + Fixes + Order-Ready Package</td><td>Agreed fixes applied; Gerbers, drill, LCSC BOM and CPL returned, 5 days</td><td class="p">$280</td></tr>
+              <tr><td>Altium Designer to KiCad 10 Migration</td><td>Convert one Altium project, ERC/DRC after migration</td><td class="p">From $150</td></tr>
+              <tr><td>ESP32 or STM32 Schematic &amp; 4-Layer JLCPCB PCB</td><td>Schematic and layout, Gerbers, BOM and CPL</td><td class="p">From $350</td></tr>
+              <tr><td>Embedded Firmware Development &amp; Board Bring-Up</td><td>ESP32, STM32 or RP2040 C/C++ firmware and first-power-on bring-up</td><td class="p">From $250</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST -->
+    <section class="contact" id="request" aria-labelledby="request-title">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="eyebrow">Request your free review</p>
+          <h2 id="request-title">Send your board and get the report within 2 business days.</h2>
+          <p class="lead">Attach the zipped KiCad project or Gerbers, and tell me the assembly service and quantity you plan to use. If the files are large, include a shared link.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="mailto:riz786zidane@gmail.com?subject=Free%20KiCad%20DFM%20Review&amp;body=Hi%2C%0A%0AI%27d%20like%20a%20free%20KiCad%20DFM%20review.%0A%0ABoard%3A%20%0AKiCad%20version%3A%20%0ATarget%20assembly%20service%20and%20quantity%3A%20%0AAnything%20I%27m%20worried%20about%3A%20%0A%0AFiles%3A%20attached%20or%20linked%20here%0A">Email riz786zidane@gmail.com</a>
+            <a class="btn btn-ghost" href="index.html#services">See all services</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <img src="assets/es_logo.png" alt="Engineering Services logo" width="776" height="645">
+          <p class="contact-name">Rizwan Isa <span>|</span> Engineering Services</p>
+          <ul>
+            <li>KiCad 10 PCB design and Altium migration</li>
+            <li>ESP32, STM32 and RP2040 firmware development</li>
+            <li>Board bring-up and Python EOL test tooling</li>
+            <li>JLCPCB turnkey DFM, BOM and CPL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Rizwan Isa | Engineering Services</p>
+      <p><a href="index.html">Back to portfolio</a></p>
+    </div>
+  </footer>
+</body>
+</html>
